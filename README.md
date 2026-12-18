@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ArticleNeuf">ArticleNeuf</a> &nbsp;·&nbsp; <strong>Alinéa 03</strong>
+  <br><sub><a href="https://github.com/ArticleNeuf/.github#readme">Manifeste</a> &nbsp;·&nbsp; <a href="LICENSE">AGPL v3</a></sub>
 </p>
 
 **Sillage** brings your rides, runs and dives together on your iPhone. It connects directly
@@ -61,7 +62,9 @@ Use `-splashFreeze 0.6` to pause the launch animation at 0.6 seconds.
 
 ## License and credits
 
-Sillage is licensed under the [GNU AGPL v3](LICENSE). It incorporates protocol and implementation work from two projects.
+Sillage is licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+
+It incorporates protocol and implementation work from two projects.
 
 - [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge) (AGPL-3.0) covers iGPSport, Garmin GFDI, FIT transfers and GPX-to-FIT course conversion.
 - [libdivecomputer](https://github.com/libdivecomputer/libdivecomputer) (LGPL-2.1) covers the Shearwater protocol and dive data format.
