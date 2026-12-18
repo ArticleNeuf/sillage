@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/ArticleNeuf">ArticleNeuf</a> &nbsp;·&nbsp; <strong>Paragraph 03</strong>
+  <a href="https://github.com/ArticleNeuf">ArticleNeuf</a> &nbsp;·&nbsp; <strong>Alinéa 03</strong>
 </p>
 
 **Sillage** brings your rides, runs and dives together on your iPhone. It connects directly
