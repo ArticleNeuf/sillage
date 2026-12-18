@@ -1,43 +1,70 @@
-# Sillage
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/ArticleNeuf/.github/main/profile/banners/sillage.png" width="100%" alt="Sillage">
+</h1>
 
-Application iOS native (SwiftUI) qui parle directement à tes appareils de sport en Bluetooth :
-compteurs vélo, montres et ordinateurs de plongée. Sans compte, sans cloud : tes activités restent sur ton iPhone.
+<p align="center">
+  <a href="https://github.com/ArticleNeuf">ArticleNeuf</a> &nbsp;·&nbsp; <strong>Paragraph 03</strong>
+</p>
 
-- **iGPSport** (BSC, iGS, BiNavi) : synchro des sorties, réglages du compteur, capteurs, envoi de parcours.
-- **Garmin** (Forerunner, Edge, fēnix, Venu, Instinct…) : synchro des activités, envoi de parcours et d'entraînements.
-- **Shearwater** (Peregrine, Perdix, Petrel, Teric…) : carnet de plongée, profil, gaz.
-- Activités : carte, graphiques, filtres par sport, recherche. Planification : parcours GPX, entraînements structurés.
-- Intégrations facultatives : Apple Santé, Strava, intervals.icu. Mode démo intégré (Réglages › Dev).
+**Sillage** brings your rides, runs and dives together on your iPhone. It connects directly
+to your bike computer, watch or dive computer over Bluetooth. You can sync an activity,
+inspect the route and plan your next outing without creating an account.
 
-iOS 26+, Swift 6, aucune dépendance.
+## Try the demo
 
-## Organisation
+Open **Devices** and choose **View a demo** to explore the logbook without connecting a device.
+You can also turn on demo mode in **Settings → Dev**.
 
-Dossiers synchronisés avec le `.xcodeproj` (un fichier ajouté est compilé sans toucher au projet) :
+Search your activities, filter by sport and explore the maps and charts. To plan the next ride,
+import a GPX route or build a structured workout.
 
-- `Shared/` : protocoles des appareils (`Protocols/`), appareils (`Devices/`), lecture des FIT (`Activities/`),
-  planification (`Plans/`), intégrations (`Integrations/`), assets.
-- `iOS/` : l'interface ; `iOS/Wake.metal` anime l'écran d'ouverture.
-- `Design/` : le visuel de l'icône et `MakeIcon.swift`, qui en tire l'icône et les images de l'ouverture.
-- `AppStore/` : fiche App Store et politique de confidentialité.
+## Supported devices
 
-Compiler pour le simulateur :
+Features vary by model.
 
-    xcodebuild -project Sillage.xcodeproj -scheme Sillage \
-      -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+| Device | Models | What you can do |
+| --- | --- | --- |
+| iGPSport | BSC, iGS, BiNavi | Sync rides, adjust settings, manage sensors and send routes |
+| Garmin | Forerunner, Edge, fēnix, Venu, Instinct and others | Sync activities and send routes and workouts |
+| Shearwater | Peregrine, Perdix, Petrel, Teric | Review dive logs, depth profiles and gas mixes |
 
-En debug, l'app vérifie au lancement ses encodeurs et décodeurs (trames iGPSport, GFDI Garmin, Shearwater, FIT)
-sur des vecteurs réels. `-sillageAutotest` enchaîne réglages, capteurs et synchro dès qu'un compteur iGPSport
-se connecte ; le journal Bluetooth est dans `Documents/Journal.log`.
+## Where your data goes
 
-## Licence et crédits
+Sillage stores your activities on your iPhone. Syncing with your devices works offline.
+You choose whether to write workouts to Apple Health or connect Strava and intervals.icu.
+See the [privacy policy](AppStore/privacy.md#sillage--privacy-policy) for details.
 
-Sillage est distribué sous **GNU AGPL v3** (voir `LICENSE`), parce qu'il reprend des protocoles et de la logique de :
+## Build from source
 
-- [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge) (AGPL-3.0) : iGPSport, Garmin GFDI, envoi de
-  fichiers FIT, conversion GPX vers parcours FIT.
-- [libdivecomputer](https://github.com/libdivecomputer/libdivecomputer) (LGPL-2.1) : protocole et format des
-  plongées Shearwater.
+Sillage uses Swift 6 and SwiftUI, targets iOS 26 or later and has no external package dependencies.
+Open `Sillage.xcodeproj` in Xcode or build for the simulator from the repository root.
 
-Les marques et logos (iGPSport, Garmin, Shearwater, Strava, Komoot, intervals.icu) appartiennent à leurs
-propriétaires ; Sillage n'est affilié à aucun d'eux.
+```sh
+xcodebuild -project Sillage.xcodeproj -scheme Sillage \
+  -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+```
+
+Xcode keeps the project folders in sync with the file system.
+
+- [Shared](Shared) contains the device drivers, Bluetooth protocols, FIT reader, training plans, integrations and assets.
+- [iOS](iOS) contains the interface and the launch animation in [Wake.metal](iOS/Wake.metal).
+- [Design](Design) contains the original artwork and [MakeIcon.swift](Design/MakeIcon.swift), which generates the icon and launch images.
+- [AppStore](AppStore) contains the store listing and privacy policy.
+
+### Debugging
+
+At launch, debug builds test the encoders and decoders against real iGPSport, Garmin GFDI,
+Shearwater and FIT samples. Launch with `-sillageAutotest` to check settings, sensors and
+sync when an iGPSport computer connects. The Bluetooth log is in `Documents/Journal.log`.
+
+Use `-splashFreeze 0.6` to pause the launch animation at 0.6 seconds.
+
+## License and credits
+
+Sillage is licensed under the [GNU AGPL v3](LICENSE). It incorporates protocol and implementation work from two projects.
+
+- [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge) (AGPL-3.0) covers iGPSport, Garmin GFDI, FIT transfers and GPX-to-FIT course conversion.
+- [libdivecomputer](https://github.com/libdivecomputer/libdivecomputer) (LGPL-2.1) covers the Shearwater protocol and dive data format.
+
+The iGPSport, Garmin, Shearwater, Strava, Komoot and intervals.icu names and logos belong
+to their respective owners. Sillage is independent of these brands.
