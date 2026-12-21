@@ -12,7 +12,7 @@ bike computer, watch or dive computer, so you can sync an activity and inspect t
 Sillage keeps your logbook on your iPhone. You can also save workouts to Apple Health.
 Plan your next outing without creating an account.
 
-[Try the demo](#try-the-demo) · [Privacy](#where-your-data-goes) · [Build from source](#build-from-source)
+[Demo](#try-the-demo) · [Privacy](#where-your-data-goes) · [Build from source](#build-from-source)
 
 ## Try the demo
 
