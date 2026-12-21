@@ -1,15 +1,15 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/banners/sillage.png" width="100%" alt="Sillage">
+  <img src="https://raw.githubusercontent.com/isoloir/.github/main/profile/banners/sillage.png" width="100%" alt="sillage">
 </h1>
 
 <p align="center">
-  <strong>Sillage</strong> <samp>/si.jaʒ/</samp> · French for <em>the wake of a boat</em>
+  <strong>sillage</strong> <samp>/si.jaʒ/</samp> · French for <em>the wake of a boat</em>
 </p>
 
-Bring rides, runs and dives to your iPhone over Bluetooth. Sillage connects directly to your
+Bring rides, runs and dives to your iPhone over Bluetooth. sillage connects directly to your
 bike computer, watch or dive computer, so you can sync an activity and inspect the route offline.
 
-Sillage keeps your logbook on your iPhone. You can also save workouts to Apple Health.
+sillage keeps your logbook on your iPhone. You can also save workouts to Apple Health.
 Plan your next outing without creating an account.
 
 [Demo](#try-the-demo) · [Privacy](#where-your-data-goes) · [Build from source](#build-from-source)
@@ -18,7 +18,7 @@ Plan your next outing without creating an account.
 
 Open **Appareils** and choose **Voir une démo** to explore the logbook before pairing a device.
 If you’ve already paired one, turn on **Réglages → Dev → Démo**.
-Sillage generates sample activities on your iPhone, so you can explore the charts offline.
+sillage generates sample activities on your iPhone, so you can explore the charts offline.
 
 ## Plan a route
 
@@ -38,7 +38,7 @@ Features vary by model.
 
 ## Where your data goes
 
-Sillage stores your activities on your iPhone. Syncing with your devices works offline.
+sillage stores your activities on your iPhone. Syncing with your devices works offline.
 You choose whether to write workouts to Apple Health or connect Strava and intervals.icu.
 
 Read the [privacy policy](AppStore/privacy.md#sillage--privacy-policy).
@@ -70,7 +70,7 @@ Use `-splashFreeze 0.6` to pause the launch animation at 0.6 seconds.
 
 ## License and credits
 
-Sillage is licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+sillage is licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
 
 It incorporates protocol and implementation work from two projects.
 
@@ -78,11 +78,11 @@ It incorporates protocol and implementation work from two projects.
 - [libdivecomputer](https://github.com/libdivecomputer/libdivecomputer) (LGPL-2.1) covers the Shearwater protocol and dive data format.
 
 The iGPSport, Garmin, Shearwater, Strava, Komoot and intervals.icu names and logos belong
-to their respective owners. Sillage is independent of these brands.
+to their respective owners. sillage is independent of these brands.
 
 ---
 
 <p align="center">
-  <a href="https://github.com/Isoloir">Isoloir</a> &nbsp;·&nbsp; Sport &nbsp;·&nbsp;
-  <a href="https://github.com/Isoloir/.github#readme">Manifeste</a>
+  <a href="https://github.com/isoloir">isoloir</a> &nbsp;·&nbsp; Sport &nbsp;·&nbsp;
+  <a href="https://github.com/isoloir/.github#readme">Manifeste</a>
 </p>

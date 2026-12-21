@@ -1,11 +1,11 @@
-# Sillage — fiche App Store Connect
+# sillage — fiche App Store Connect
 
 Bundle ID : `fr.cbrunie.sillage` (iPhone).
-Langue principale : Anglais (UK), français en seconde langue, comme Platine.
+Langue principale : Anglais (UK), français en seconde langue, comme platine.
 
 ## English (UK) — langue principale de la fiche
 
-- **Name** : `Sillage` (si pris : `Sillage — Ride, Run, Dive`)
+- **Name** : `sillage` (si pris : `sillage — Ride, Run, Dive`)
 - **Subtitle** (30 max) : `Your devices. Your data.`
 
 **Promotional Text** (170 max)
@@ -15,7 +15,7 @@ Your bike computer, watch and dive computer, straight to your iPhone over Blueto
 
 **Description**
 ```
-Sillage talks directly to your sports devices over Bluetooth, with no account and no cloud. Your activities come to your iPhone and stay there.
+sillage talks directly to your sports devices over Bluetooth, with no account and no cloud. Your activities come to your iPhone and stay there.
 
 YOUR DEVICES
 • iGPSport bike computers (BSC, iGS, BiNavi): sync rides, change the computer's settings, pair speed, cadence and heart-rate sensors
@@ -37,7 +37,7 @@ OPTIONAL INTEGRATIONS
 • Strava and intervals.icu: upload your activities, import routes and planned workouts
 Off by default: nothing leaves your iPhone unless you turn them on.
 
-Sillage is open source. It collects no data.
+sillage is open source. It collects no data.
 ```
 
 **Keywords** (100 max)
@@ -47,7 +47,7 @@ garmin,igpsport,shearwater,bike computer,dive log,fit,gpx,bluetooth,cycling,runn
 
 **What's New**
 ```
-First release of Sillage.
+First release of sillage.
 ```
 
 - **Copyright** : `2026 cbrunie`
@@ -57,7 +57,7 @@ First release of Sillage.
 
 ## Informations de l'app (version française)
 
-- **Nom** (30 max) : `Sillage`
+- **Nom** (30 max) : `sillage`
 - **Sous-titre** (30 max) : `Tes appareils. Tes données.`
 - **Catégorie principale** : Forme et santé
 - **Catégorie secondaire** : Sports
@@ -72,7 +72,7 @@ Ton compteur vélo, ta montre et ton ordinateur de plongée, directement sur ton
 ## Description (4000 max)
 
 ```
-Sillage parle directement à tes appareils de sport en Bluetooth, sans compte et sans cloud. Tes activités arrivent sur ton iPhone et y restent.
+sillage parle directement à tes appareils de sport en Bluetooth, sans compte et sans cloud. Tes activités arrivent sur ton iPhone et y restent.
 
 TES APPAREILS
 • Compteurs vélo iGPSport (BSC, iGS, BiNavi) : synchro des sorties, réglages du compteur, appairage des capteurs de vitesse, de cadence et de fréquence cardiaque
@@ -94,7 +94,7 @@ INTÉGRATIONS FACULTATIVES
 • Strava et intervals.icu : envoi de tes activités, import d'itinéraires et d'entraînements prévus
 Désactivées par défaut : rien ne quitte ton iPhone sans ton accord.
 
-Sillage est open source. Il ne collecte aucune donnée.
+sillage est open source. Il ne collecte aucune donnée.
 ```
 
 ## Mots-clés (100 max, sans espaces après les virgules)
@@ -106,7 +106,7 @@ garmin,igpsport,shearwater,compteur vélo,plongée,fit,gpx,bluetooth,vélo,cours
 ## Nouveautés de cette version
 
 ```
-Première version de Sillage.
+Première version de sillage.
 ```
 
 ## Informations pour la vérification (App Review)
@@ -115,7 +115,7 @@ Première version de Sillage.
 - **Notes** (en anglais) :
 
 ```
-Sillage connects over Bluetooth to the user's own sports devices (iGPSport and Garmin bike computers and watches, Shearwater dive computers). There is no account and no server run by us.
+sillage connects over Bluetooth to the user's own sports devices (iGPSport and Garmin bike computers and watches, Shearwater dive computers). There is no account and no server run by us.
 
 To review the app without hardware, use the built-in demo mode:
 1. Open the "Réglages" (Settings) tab.
