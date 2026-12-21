@@ -1,10 +1,10 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/ArticleNeuf/.github/main/profile/banners/sillage.png" width="100%" alt="Sillage">
+  <img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/banners/sillage.png" width="100%" alt="Sillage">
 </h1>
 
 <p align="center">
-  <a href="https://github.com/ArticleNeuf">ArticleNeuf</a> &nbsp;·&nbsp; <strong>Alinéa 03</strong>
-  <br><sub><a href="https://github.com/ArticleNeuf/.github#readme">Manifeste</a> &nbsp;·&nbsp; <a href="LICENSE">AGPL v3</a></sub>
+  <a href="https://github.com/Isoloir">Isoloir</a> &nbsp;·&nbsp; <strong>03 · Sport</strong>
+  <br><sub><a href="https://github.com/Isoloir/.github#readme">Manifeste</a> &nbsp;·&nbsp; <a href="LICENSE">AGPL v3</a></sub>
 </p>
 
 **Sillage** brings your rides, runs and dives together on your iPhone. It connects directly
