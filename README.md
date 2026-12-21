@@ -2,7 +2,9 @@
   <img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/banners/sillage.png" width="100%" alt="Sillage">
 </h1>
 
-**Sillage** <samp>/si.jaʒ/</samp> · French for *the wake of a boat*
+<p align="center">
+  <strong>Sillage</strong> <samp>/si.jaʒ/</samp> · French for <em>the wake of a boat</em>
+</p>
 
 Bring rides, runs and dives to your iPhone over Bluetooth. Sillage connects directly to your
 bike computer, watch or dive computer, so you can sync an activity and inspect the route offline.
@@ -14,11 +16,15 @@ Plan your next outing without creating an account.
 
 ## Try the demo
 
-Open **Devices** and choose **View a demo** to explore the logbook without connecting a device.
-You can also turn on demo mode in **Settings → Dev**.
+Open **Appareils** and choose **Voir une démo** to explore the logbook before pairing a device.
+If you’ve already paired one, turn on **Réglages → Dev → Démo**.
+Sillage generates sample activities on your iPhone, so you can explore the charts offline.
 
-Search your activities, filter by sport and explore the maps and charts. To plan the next ride,
-import a GPX route or build a structured workout.
+## Plan a route
+
+In **Planifier**, tap **+** and choose **Importer un GPX**. Select a GPX file, then open the route
+to review its distance and elevation gain. Connect a compatible bike computer or watch and select it
+under **Envoyer sur** to transfer the route. To build a workout, choose **+ → Nouvel entraînement**.
 
 ## Supported devices
 
@@ -34,12 +40,13 @@ Features vary by model.
 
 Sillage stores your activities on your iPhone. Syncing with your devices works offline.
 You choose whether to write workouts to Apple Health or connect Strava and intervals.icu.
-See the [privacy policy](AppStore/privacy.md#sillage--privacy-policy) for details.
+
+Read the [privacy policy](AppStore/privacy.md#sillage--privacy-policy).
 
 ## Build from source
 
-Sillage uses Swift 6 and SwiftUI, targets iOS 26 or later and has no external package dependencies.
-Open `Sillage.xcodeproj` in Xcode or build for the simulator from the repository root.
+The SwiftUI app targets iOS 26 or later and has no external package dependencies.
+The project was created with Xcode 27 and uses Swift 6. Open `Sillage.xcodeproj` or build for the simulator from the repository root.
 
 ```sh
 xcodebuild -project Sillage.xcodeproj -scheme Sillage \
@@ -75,4 +82,7 @@ to their respective owners. Sillage is independent of these brands.
 
 ---
 
-[Isoloir](https://github.com/Isoloir) · 03 · Sport · [Manifeste](https://github.com/Isoloir/.github#readme)
+<p align="center">
+  <a href="https://github.com/Isoloir">Isoloir</a> &nbsp;·&nbsp; Sport &nbsp;·&nbsp;
+  <a href="https://github.com/Isoloir/.github#readme">Manifeste</a>
+</p>
