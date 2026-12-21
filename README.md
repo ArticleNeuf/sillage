@@ -2,14 +2,15 @@
   <img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/banners/sillage.png" width="100%" alt="Sillage">
 </h1>
 
-<p align="center">
-  <a href="https://github.com/Isoloir">Isoloir</a> &nbsp;·&nbsp; <strong>03 · Sport</strong>
-  <br><sub><a href="https://github.com/Isoloir/.github#readme">Manifeste</a> &nbsp;·&nbsp; <a href="LICENSE">AGPL v3</a></sub>
-</p>
+**Sillage** <samp>/si.jaʒ/</samp> · French for *the wake of a boat*
 
-**Sillage** brings your rides, runs and dives together on your iPhone. It connects directly
-to your bike computer, watch or dive computer over Bluetooth. You can sync an activity,
-inspect the route and plan your next outing without creating an account.
+Bring rides, runs and dives to your iPhone over Bluetooth. Sillage connects directly to your
+bike computer, watch or dive computer, so you can sync an activity and inspect the route offline.
+
+Sillage keeps your logbook on your iPhone. You can also save workouts to Apple Health.
+Plan your next outing without creating an account.
+
+[Try the demo](#try-the-demo) · [Privacy](#where-your-data-goes) · [Build from source](#build-from-source)
 
 ## Try the demo
 
@@ -71,3 +72,7 @@ It incorporates protocol and implementation work from two projects.
 
 The iGPSport, Garmin, Shearwater, Strava, Komoot and intervals.icu names and logos belong
 to their respective owners. Sillage is independent of these brands.
+
+---
+
+[Isoloir](https://github.com/Isoloir) · 03 · Sport · [Manifeste](https://github.com/Isoloir/.github#readme)
